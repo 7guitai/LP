@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAFÉ LUMIÈRE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="logo">CAFÉ LUMIÈRE</a>
+      <nav class="nav">
+        <a href="#menu" class="nav__link">Menu</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#access" class="nav__link">Access</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#menu" class="mobile-nav__link">Menu</a>
+    <a href="#about" class="mobile-nav__link">About</a>
+    <a href="#access" class="mobile-nav__link">Access</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__sub">Specialty Coffee &amp; Artisan Food</p>
+      <h1 class="hero__title">CAFÉ<br /><em>LUMIÈRE</em></h1>
+      <p class="hero__desc">光と静寂に包まれた、上質なひとときを。</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">メニューを見る</a>
+        <a href="#access" class="btn btn--outline">アクセス</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Concept -->
+  <section class="concept" id="about">
+    <div class="container">
+      <div class="concept__grid">
+        <div class="concept__image">
+          <div class="concept__img-frame">
+            <div class="concept__img-inner"></div>
+          </div>
+        </div>
+        <div class="concept__text">
+          <span class="label">Our Story</span>
+          <h2 class="section-title">こだわりの一杯と、<br />心地よい空間を。</h2>
+          <p class="concept__body">
+            CAFÉ LUMIÈREは、日常の喧騒から離れ、ゆっくりとした時間を過ごせる場所として生まれました。厳選されたスペシャルティコーヒーと、旬の素材を使ったフードで、五感を満たす体験をお届けします。
+          </p>
+          <p class="concept__body">
+            バリスタが丁寧にハンドドリップする一杯は、あなたの大切な時間をさらに豊かにしてくれるはずです。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Our Menu</span>
+        <h2 class="section-title">メニュー</h2>
+        <p class="section-desc">素材の個性を引き出した、季節のメニューをご用意しています。</p>
+      </div>
+
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-tab="drinks">Drinks</button>
+        <button class="menu__tab" data-tab="food">Food</button>
+        <button class="menu__tab" data-tab="sweets">Sweets</button>
+      </div>
+
+      <div class="menu__panels">
+        <!-- Drinks -->
+        <div class="menu__panel active" id="panel-drinks">
+          <div class="menu__grid">
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--latte"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Specialty Latte</h3>
+                  <span class="menu__card-price">¥680</span>
+                </div>
+                <p class="menu__card-desc">エチオピア産シングルオリジン豆を使用した、フルーティーなラテ。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--pour"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Hand Drip Coffee</h3>
+                  <span class="menu__card-price">¥750</span>
+                </div>
+                <p class="menu__card-desc">産地・焙煎度をお選びいただける本格ハンドドリップ。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--matcha"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Matcha Latte</h3>
+                  <span class="menu__card-price">¥700</span>
+                </div>
+                <p class="menu__card-desc">宇治産一番摘み抹茶を使用した、まろやかな風味。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--hojicha"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Hojicha Latte</h3>
+                  <span class="menu__card-price">¥680</span>
+                </div>
+                <p class="menu__card-desc">香ばしく深みのある焙じ茶を、ミルクでまろやかに仕上げました。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Food -->
+        <div class="menu__panel" id="panel-food">
+          <div class="menu__grid">
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--toast"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Avocado Toast</h3>
+                  <span class="menu__card-price">¥1,100</span>
+                </div>
+                <p class="menu__card-desc">自家製天然酵母パンに、濃厚アボカドと半熟卵を添えて。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--soup"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">季節のスープセット</h3>
+                  <span class="menu__card-price">¥980</span>
+                </div>
+                <p class="menu__card-desc">旬の野菜を使ったスープと、バゲットのセット。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--sandwich"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">クラブサンドイッチ</h3>
+                  <span class="menu__card-price">¥1,200</span>
+                </div>
+                <p class="menu__card-desc">野菜たっぷり、食べ応えのあるクラブサンド。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--quiche"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">本日のキッシュ</h3>
+                  <span class="menu__card-price">¥850</span>
+                </div>
+                <p class="menu__card-desc">毎日手作り。サラダ付きで栄養バランス抜群。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sweets -->
+        <div class="menu__panel" id="panel-sweets">
+          <div class="menu__grid">
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--cake"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">ガトーショコラ</h3>
+                  <span class="menu__card-price">¥680</span>
+                </div>
+                <p class="menu__card-desc">カカオ70%使用。濃厚でとろける口どけ。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--tart"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">季節のフルーツタルト</h3>
+                  <span class="menu__card-price">¥750</span>
+                </div>
+                <p class="menu__card-desc">旬のフルーツをたっぷり使ったパティシエ特製タルト。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--scone"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">バタースコーン</h3>
+                  <span class="menu__card-price">¥480</span>
+                </div>
+                <p class="menu__card-desc">毎朝焼き上げる、外はサクッと中はふんわりスコーン。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-img menu__card-img--pudding"></div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">濃厚プリン</h3>
+                  <span class="menu__card-price">¥580</span>
+                </div>
+                <p class="menu__card-desc">卵黄をたっぷり使った、昔ながらの固めプリン。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--1"></div>
+      <div class="gallery__item gallery__item--2"></div>
+      <div class="gallery__item gallery__item--3"></div>
+      <div class="gallery__item gallery__item--4"></div>
+      <div class="gallery__item gallery__item--5"></div>
+    </div>
+  </section>
+
+  <!-- Access -->
+  <section class="access" id="access">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="label label--light">Access</span>
+        <h2 class="section-title section-title--light">アクセス</h2>
+      </div>
+      <div class="access__grid">
+        <div class="access__info">
+          <div class="access__item">
+            <span class="access__icon">&#9679;</span>
+            <div>
+              <h4 class="access__label">住所</h4>
+              <p class="access__value">東京都渋谷区神宮前 3-12-8<br />LUMIÈRE BLDG. 1F</p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">&#9679;</span>
+            <div>
+              <h4 class="access__label">アクセス</h4>
+              <p class="access__value">東京メトロ千代田線「明治神宮前」駅<br />5番出口より徒歩3分</p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">&#9679;</span>
+            <div>
+              <h4 class="access__label">営業時間</h4>
+              <p class="access__value">月〜金　8:00 – 20:00<br />土・日・祝　9:00 – 21:00</p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">&#9679;</span>
+            <div>
+              <h4 class="access__label">定休日</h4>
+              <p class="access__value">年末年始（12/31 〜 1/3）</p>
+            </div>
+          </div>
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn--light">Google マップで開く</a>
+        </div>
+        <div class="access__map">
+          <div class="access__map-inner">
+            <div class="access__map-placeholder">
+              <div class="access__map-pin"></div>
+              <p>CAFÉ LUMIÈRE</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">CAFÉ LUMIÈRE</p>
+        <p class="footer__tagline">Light up your everyday moment.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#access">Access</a>
+      </nav>
+      <p class="footer__copy">&copy; 2024 CAFÉ LUMIÈRE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
