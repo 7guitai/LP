@@ -1,5 +1,12 @@
 'use strict';
 
+// ── Portfolio badge close ─────────────────────────────────────
+const portfolioBadge = document.getElementById('portfolioBadge');
+const portfolioBadgeClose = document.getElementById('portfolioBadgeClose');
+portfolioBadgeClose.addEventListener('click', () => {
+  portfolioBadge.classList.add('hidden');
+});
+
 // ── Header scroll effect ──────────────────────────────────────
 const header = document.getElementById('header');
 window.addEventListener('scroll', () => {

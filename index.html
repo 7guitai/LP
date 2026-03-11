@@ -3,13 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAFÉ LUMIÈRE</title>
+  <title>CAFÉ LUMIÈRE — Specialty Coffee &amp; Artisan Food</title>
+  <meta name="description" content="光と静寂に包まれた、上質なカフェ体験を。スペシャルティコーヒーと旬のフードをご用意しています。" />
+
+  <!-- OGP -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CAFÉ LUMIÈRE — Specialty Coffee &amp; Artisan Food" />
+  <meta property="og:description" content="光と静寂に包まれた、上質なカフェ体験を。スペシャルティコーヒーと旬のフードをご用意しています。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- Portfolio Badge -->
+  <div class="portfolio-badge" id="portfolioBadge">
+    <span class="portfolio-badge__label">SAMPLE SITE</span>
+    <button class="portfolio-badge__close" id="portfolioBadgeClose" aria-label="閉じる">✕</button>
+  </div>
 
   <!-- Navigation -->
   <header class="header" id="header">
@@ -95,7 +111,7 @@
         <div class="menu__panel active" id="panel-drinks">
           <div class="menu__grid">
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--latte"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">Specialty Latte</h3>
@@ -105,7 +121,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--pour"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">Hand Drip Coffee</h3>
@@ -115,7 +131,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--matcha"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">Matcha Latte</h3>
@@ -125,7 +141,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--hojicha"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">Hojicha Latte</h3>
@@ -141,7 +157,7 @@
         <div class="menu__panel" id="panel-food">
           <div class="menu__grid">
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--toast"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">Avocado Toast</h3>
@@ -151,7 +167,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--soup"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">季節のスープセット</h3>
@@ -161,7 +177,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--sandwich"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">クラブサンドイッチ</h3>
@@ -171,7 +187,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--quiche"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1565299715199-866c917206bb?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">本日のキッシュ</h3>
@@ -187,7 +203,7 @@
         <div class="menu__panel" id="panel-sweets">
           <div class="menu__grid">
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--cake"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">ガトーショコラ</h3>
@@ -197,7 +213,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--tart"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">季節のフルーツタルト</h3>
@@ -207,7 +223,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--scone"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">バタースコーン</h3>
@@ -217,7 +233,7 @@
               </div>
             </div>
             <div class="menu__card">
-              <div class="menu__card-img menu__card-img--pudding"></div>
+              <div class="menu__card-img" style="background-image:url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80&auto=format&fit=crop')"></div>
               <div class="menu__card-body">
                 <div class="menu__card-header">
                   <h3 class="menu__card-name">濃厚プリン</h3>
@@ -256,14 +272,14 @@
             <span class="access__icon">&#9679;</span>
             <div>
               <h4 class="access__label">住所</h4>
-              <p class="access__value">東京都渋谷区神宮前 3-12-8<br />LUMIÈRE BLDG. 1F</p>
+              <p class="access__value">○○市○○区架空町 1-2-3<br />LUMIÈRE BLDG. 1F<br /><small class="access__dummy">※ サンプル用ダミー住所です</small></p>
             </div>
           </div>
           <div class="access__item">
             <span class="access__icon">&#9679;</span>
             <div>
               <h4 class="access__label">アクセス</h4>
-              <p class="access__value">東京メトロ千代田線「明治神宮前」駅<br />5番出口より徒歩3分</p>
+              <p class="access__value">○○線「○○駅」北口より徒歩5分<br /><small class="access__dummy">※ サンプル用ダミー情報です</small></p>
             </div>
           </div>
           <div class="access__item">
@@ -280,7 +296,7 @@
               <p class="access__value">年末年始（12/31 〜 1/3）</p>
             </div>
           </div>
-          <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn--light">Google マップで開く</a>
+          <a href="#" class="btn btn--light">Google マップで開く</a>
         </div>
         <div class="access__map">
           <div class="access__map-inner">
@@ -294,19 +310,46 @@
     </div>
   </section>
 
+  <!-- Portfolio CTA -->
+  <section class="portfolio-cta">
+    <div class="container">
+      <div class="portfolio-cta__inner">
+        <div class="portfolio-cta__text">
+          <span class="label">Portfolio</span>
+          <h2 class="portfolio-cta__title">このサイトはLP制作のサンプルです</h2>
+          <p class="portfolio-cta__desc">
+            カフェ・飲食店・サロンなど、業種に合わせたランディングページを制作いたします。<br />
+            デザインからコーディングまで、一貫してご対応可能です。
+          </p>
+          <ul class="portfolio-cta__features">
+            <li>レスポンシブ対応（スマートフォン・タブレット・PC）</li>
+            <li>アニメーション・インタラクション実装</li>
+            <li>SEO対策・OGP設定</li>
+            <li>納品後の修正・保守サポートあり</li>
+          </ul>
+        </div>
+        <div class="portfolio-cta__action">
+          <a href="mailto:your@email.com" class="btn btn--cta">制作のご相談はこちら</a>
+          <p class="portfolio-cta__note">your@email.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <p class="footer__logo">CAFÉ LUMIÈRE</p>
         <p class="footer__tagline">Light up your everyday moment.</p>
+        <p class="footer__sample-note">※ これはLP制作実績のサンプルサイトです。実在の店舗とは関係ありません。</p>
       </div>
       <nav class="footer__nav">
         <a href="#menu">Menu</a>
         <a href="#about">About</a>
         <a href="#access">Access</a>
       </nav>
-      <p class="footer__copy">&copy; 2024 CAFÉ LUMIÈRE. All rights reserved.</p>
+      <p class="footer__copy">&copy; 2026 Portfolio Sample — CAFÉ LUMIÈRE. All rights reserved.</p>
     </div>
   </footer>
 

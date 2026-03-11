@@ -441,19 +441,7 @@ a { text-decoration: none; color: inherit; }
   background: var(--color-cream) center / cover no-repeat;
 }
 
-/* Placeholder gradient images (cafe-themed colors) */
-.menu__card-img--latte    { background: linear-gradient(135deg, #c8a882 0%, #a07850 100%); }
-.menu__card-img--pour     { background: linear-gradient(135deg, #3d2b1f 0%, #7a5c40 100%); }
-.menu__card-img--matcha   { background: linear-gradient(135deg, #6a8c5a 0%, #3d5c30 100%); }
-.menu__card-img--hojicha  { background: linear-gradient(135deg, #8c6a3a 0%, #5c3d1e 100%); }
-.menu__card-img--toast    { background: linear-gradient(135deg, #e8c878 0%, #c8a050 100%); }
-.menu__card-img--soup     { background: linear-gradient(135deg, #d4785a 0%, #a85030 100%); }
-.menu__card-img--sandwich { background: linear-gradient(135deg, #a8c878 0%, #7a9a50 100%); }
-.menu__card-img--quiche   { background: linear-gradient(135deg, #e8b878 0%, #c89050 100%); }
-.menu__card-img--cake     { background: linear-gradient(135deg, #4a3028 0%, #7a5040 100%); }
-.menu__card-img--tart     { background: linear-gradient(135deg, #e87878 0%, #c85050 100%); }
-.menu__card-img--scone    { background: linear-gradient(135deg, #e8d0a8 0%, #c8a878 100%); }
-.menu__card-img--pudding  { background: linear-gradient(135deg, #e8c040 0%, #c89820 100%); }
+/* Images now applied via inline style in HTML (background-image: url(...)) */
 
 /* Card image decorative overlay */
 .menu__card-img::after {
@@ -508,12 +496,20 @@ a { text-decoration: none; color: inherit; }
 
 .gallery__item--1 {
   grid-column: span 2; grid-row: span 2;
-  background: linear-gradient(135deg, #3d2b1f 20%, #7a5c40 80%);
+  background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80&auto=format&fit=crop');
 }
-.gallery__item--2 { background: linear-gradient(135deg, #c8a882 0%, #a07850 100%); }
-.gallery__item--3 { background: linear-gradient(135deg, #6a8c5a 0%, #3d5c30 100%); }
-.gallery__item--4 { background: linear-gradient(135deg, #d4c0a8 0%, #a89070 100%); }
-.gallery__item--5 { background: linear-gradient(135deg, #e8d0a8 0%, #c8a878 100%); }
+.gallery__item--2 {
+  background-image: url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80&auto=format&fit=crop');
+}
+.gallery__item--3 {
+  background-image: url('https://images.unsplash.com/photo-1521302200778-33500795e128?w=600&q=80&auto=format&fit=crop');
+}
+.gallery__item--4 {
+  background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80&auto=format&fit=crop');
+}
+.gallery__item--5 {
+  background-image: url('https://images.unsplash.com/photo-1507914372368-b2b085b925a1?w=600&q=80&auto=format&fit=crop');
+}
 
 /* ─────────────────────────────────────────
    Access
@@ -592,6 +588,128 @@ a { text-decoration: none; color: inherit; }
 }
 
 /* ─────────────────────────────────────────
+   Portfolio Badge
+───────────────────────────────────────── */
+.portfolio-badge {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(26,22,18,0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--color-gold);
+  border-radius: 100px;
+  padding: 8px 16px 8px 20px;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.portfolio-badge.hidden {
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+}
+.portfolio-badge__label {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  color: var(--color-gold);
+  white-space: nowrap;
+}
+.portfolio-badge__close {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.4);
+  font-size: 11px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px;
+  transition: color var(--transition);
+}
+.portfolio-badge__close:hover { color: var(--color-white); }
+
+/* Access dummy note */
+.access__dummy {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: rgba(201,169,110,0.6);
+  letter-spacing: 0.04em;
+}
+
+/* ─────────────────────────────────────────
+   Portfolio CTA
+───────────────────────────────────────── */
+.portfolio-cta {
+  padding: 100px 0;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-cream);
+}
+.portfolio-cta__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 60px;
+  align-items: center;
+}
+.portfolio-cta__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 300;
+  color: var(--color-dark);
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.portfolio-cta__desc {
+  font-size: 14px;
+  line-height: 2;
+  color: var(--color-text-lt);
+  margin-bottom: 24px;
+}
+.portfolio-cta__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.portfolio-cta__features li {
+  font-size: 13px;
+  color: var(--color-text-lt);
+  padding-left: 18px;
+  position: relative;
+}
+.portfolio-cta__features li::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 10px;
+  width: 6px; height: 1px;
+  background: var(--color-gold);
+}
+.portfolio-cta__action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.btn--cta {
+  background: var(--color-dark);
+  color: var(--color-white);
+  border-color: var(--color-dark);
+  white-space: nowrap;
+  padding: 16px 40px;
+  font-size: 13px;
+}
+.btn--cta:hover {
+  background: var(--color-brown);
+  border-color: var(--color-brown);
+}
+.portfolio-cta__note {
+  font-size: 12px;
+  color: var(--color-text-lt);
+  letter-spacing: 0.05em;
+}
+
+/* ─────────────────────────────────────────
    Footer
 ───────────────────────────────────────── */
 .footer {
@@ -631,6 +749,11 @@ a { text-decoration: none; color: inherit; }
 }
 .footer__nav a:hover { color: var(--color-gold); }
 .footer__copy { font-size: 11px; }
+.footer__sample-note {
+  margin-top: 8px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+}
 
 /* ─────────────────────────────────────────
    Animations
@@ -668,6 +791,8 @@ a { text-decoration: none; color: inherit; }
     grid-template-rows: 160px 160px;
   }
   .gallery__item--1 { grid-column: span 1; grid-row: span 2; }
+  .portfolio-cta__inner { grid-template-columns: 1fr; gap: 40px; }
+  .portfolio-cta__action { align-items: flex-start; }
 }
 
 @media (max-width: 640px) {
