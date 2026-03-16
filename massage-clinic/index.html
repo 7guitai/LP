@@ -3,526 +3,637 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YURAGI 整体院 — 根本改善の整体・鍼灸</title>
-  <meta name="description" content="完全個室・国家資格者による整体・鍼灸院。腰痛・肩こり・産後ケアに対応。LINEで24時間予約受付中。" />
+  <title>からだ工房 Midori — 整体・鍼灸院</title>
+  <meta name="description" content="国家資格者が担当する完全個室の整体・鍼灸院。腰痛・肩こり・産後ケアに対応。渋谷駅徒歩5分。LINEで24時間予約受付。" />
 
-  <!-- OGP -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="YURAGI 整体院 — 根本改善の整体・鍼灸" />
-  <meta property="og:description" content="完全個室・国家資格者による整体・鍼灸院。腰痛・肩こり・産後ケアに対応。LINEで24時間予約受付中。" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:title" content="からだ工房 Midori — 整体・鍼灸院" />
+  <meta property="og:description" content="国家資格者が担当する完全個室の整体・鍼灸院。腰痛・肩こり・産後ケアに対応。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80&auto=format&fit=crop" />
   <meta property="og:locale" content="ja_JP" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+JP:wght@300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Portfolio Badge -->
-  <div class="portfolio-badge" id="portfolioBadge">
-    <span class="portfolio-badge__label">SAMPLE SITE</span>
-    <button class="portfolio-badge__close" id="portfolioBadgeClose" aria-label="閉じる">✕</button>
+  <!-- Sample Badge -->
+  <div class="sample-badge" id="sampleBadge">
+    <span>SAMPLE SITE</span>
+    <button id="sampleBadgeClose" aria-label="閉じる">✕</button>
   </div>
 
-  <!-- Navigation -->
+  <!-- ── Header ──────────────────────────────────────────────── -->
   <header class="header" id="header">
     <div class="header__inner">
       <a href="#" class="logo">
-        <span class="logo__en">YURAGI</span>
-        <span class="logo__ja">整体院</span>
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">からだ工房 <strong>Midori</strong></span>
       </a>
-      <nav class="nav">
-        <a href="#menu" class="nav__link">料金表</a>
+      <nav class="nav" id="nav">
+        <a href="#symptoms" class="nav__link">お悩み</a>
+        <a href="#price" class="nav__link">料金</a>
         <a href="#flow" class="nav__link">予約の流れ</a>
         <a href="#reviews" class="nav__link">口コミ</a>
         <a href="#access" class="nav__link">アクセス</a>
-        <a href="https://line.me/R/" class="btn btn--line nav__line" target="_blank" rel="noopener">
-          <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-          LINE で予約
-        </a>
       </nav>
-      <button class="nav__toggle" id="navToggle" aria-label="メニューを開く">
+      <a href="https://line.me/R/" class="btn-line header-line" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINE予約
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Nav -->
-  <div class="mobile-nav" id="mobileNav">
-    <a href="#menu" class="mobile-nav__link">料金表</a>
-    <a href="#flow" class="mobile-nav__link">予約の流れ</a>
-    <a href="#reviews" class="mobile-nav__link">口コミ</a>
-    <a href="#access" class="mobile-nav__link">アクセス</a>
-    <a href="https://line.me/R/" class="btn btn--line mobile-nav__line" target="_blank" rel="noopener">
-      <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-      LINEで予約する
-    </a>
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__inner">
+      <nav class="drawer__nav">
+        <a href="#symptoms" class="drawer__link">お悩み</a>
+        <a href="#price" class="drawer__link">料金</a>
+        <a href="#flow" class="drawer__link">予約の流れ</a>
+        <a href="#reviews" class="drawer__link">口コミ</a>
+        <a href="#access" class="drawer__link">アクセス</a>
+      </nav>
+      <a href="https://line.me/R/" class="btn-line drawer__line" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINEで今すぐ予約
+      </a>
+    </div>
   </div>
 
-  <!-- ─── Hero ─────────────────────────────────────────────────── -->
-  <section class="hero" id="home">
-    <div class="hero__bg"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <p class="hero__badge">完全個室 ・ 国家資格保有者施術 ・ 当日予約OK</p>
-      <h1 class="hero__title">体の不調、<br><em>根本から</em><br>整えます。</h1>
-      <p class="hero__desc">柔道整復師・鍼灸師による丁寧な施術で<br>慢性的な痛みや疲れを根本から改善します</p>
+  <!-- ── Hero ────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero__text fade-up">
+      <div class="hero__tags">
+        <span class="tag">完全個室</span>
+        <span class="tag">国家資格保有</span>
+        <span class="tag">当日予約OK</span>
+      </div>
+      <h1 class="hero__title">
+        体の痛みを、<br>
+        <em>根本</em>から<br>
+        解消します。
+      </h1>
+      <p class="hero__desc">
+        柔道整復師・鍼灸師が一人ひとりの体の状態を丁寧に診て、
+        慢性的な痛みや不調の原因にアプローチします。
+      </p>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">1,200<small>名+</small></span>
+          <span class="stat__label">累計来院数</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">★ 4.9</span>
+          <span class="stat__label">口コミ評価</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">10<small>年</small></span>
+          <span class="stat__label">開業実績</span>
+        </div>
+      </div>
       <div class="hero__actions">
-        <a href="https://line.me/R/" class="btn btn--line btn--line-hero" target="_blank" rel="noopener">
-          <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-          LINEで今すぐ予約
-        </a>
-        <a href="#menu" class="btn btn--ghost">料金を見る</a>
-      </div>
-    </div>
-    <div class="hero__scroll">
-      <span>Scroll</span>
-      <div class="hero__scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- ─── Features ─────────────────────────────────────────────── -->
-  <section class="features" id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="label">Our Promise</span>
-        <h2 class="section-title">安心して通えるための<br>3つのこだわり</h2>
-      </div>
-      <div class="features__grid">
-        <div class="features__card reveal">
-          <div class="features__icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="10" y="6" width="28" height="36" rx="3"/>
-              <path d="M18 6v4a6 6 0 0 0 12 0V6"/>
-              <path d="M16 22h16M16 30h10"/>
-            </svg>
-          </div>
-          <h3 class="features__title">完全個室</h3>
-          <p class="features__desc">プライバシーを守るための完全個室制。周りを気にせず、リラックスして施術を受けていただけます。</p>
-        </div>
-        <div class="features__card reveal">
-          <div class="features__icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <circle cx="24" cy="15" r="8"/>
-              <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16"/>
-              <path d="M30 26l3 5-3 5M18 26l-3 5 3 5"/>
-            </svg>
-          </div>
-          <h3 class="features__title">国家資格保有者</h3>
-          <p class="features__desc">柔道整復師・鍼灸師の国家資格を持つスタッフのみが施術を担当。確かな技術と知識でお体を診ます。</p>
-        </div>
-        <div class="features__card reveal">
-          <div class="features__icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="8" y="12" width="32" height="28" rx="2"/>
-              <path d="M16 8v8M32 8v8M8 24h32"/>
-              <circle cx="32" cy="34" r="2" fill="currentColor" stroke="none"/>
-              <circle cx="24" cy="34" r="2" fill="currentColor" stroke="none"/>
-            </svg>
-          </div>
-          <h3 class="features__title">当日予約OK</h3>
-          <p class="features__desc">LINEで24時間いつでも予約リクエスト可能。空き枠があれば当日でもご対応します。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Menu / Price ──────────────────────────────────────────── -->
-  <section class="menu" id="menu">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="label">Price Menu</span>
-        <h2 class="section-title">料金表</h2>
-        <p class="section-desc">すべての料金は税込み表示です。初回のお客様には無料カウンセリングを実施しています。</p>
-      </div>
-
-      <div class="menu__tabs reveal" role="tablist">
-        <button class="menu__tab active" data-tab="seitai" role="tab" aria-selected="true">整体コース</button>
-        <button class="menu__tab" data-tab="shinkyu" role="tab" aria-selected="false">鍼灸コース</button>
-        <button class="menu__tab" data-tab="sango" role="tab" aria-selected="false">産後ケア</button>
-      </div>
-
-      <!-- 整体コース -->
-      <div id="panel-seitai" class="menu__panel active" role="tabpanel">
-        <div class="price-list">
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">首・肩集中コース</h3>
-              <p class="price-item__desc">首・肩周りの筋肉のコリや張りを重点的にほぐします。デスクワークの方に人気。</p>
-              <span class="price-item__time">30分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥3,300</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">全身整体コース</h3>
-              <p class="price-item__desc">全身のバランスを整える基本コース。初めての方にもおすすめです。</p>
-              <span class="price-item__time">60分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥6,600</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item price-item--featured reveal">
-            <div class="price-item__badge">人気 No.1</div>
-            <div class="price-item__info">
-              <h3 class="price-item__name">全身整体プレミアム</h3>
-              <p class="price-item__desc">じっくり時間をかけて全身を丁寧に調整。慢性的な痛みにお悩みの方に。</p>
-              <span class="price-item__time">90分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥9,900</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">腰痛特化コース</h3>
-              <p class="price-item__desc">腰痛・坐骨神経痛など腰のお悩みに特化した専門コース。</p>
-              <span class="price-item__time">60分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥7,700</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-        </div>
-        <p class="menu__note">※ 初回限定：全身整体コース（60分）が <strong>¥4,980</strong>（税込）でご利用いただけます</p>
-      </div>
-
-      <!-- 鍼灸コース -->
-      <div id="panel-shinkyu" class="menu__panel" role="tabpanel">
-        <div class="price-list">
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">鍼灸治療</h3>
-              <p class="price-item__desc">ツボに鍼・灸を施し、自然治癒力を高める伝統的な東洋医学の治療法。</p>
-              <span class="price-item__time">40分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥5,500</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item price-item--featured reveal">
-            <div class="price-item__badge">おすすめ</div>
-            <div class="price-item__info">
-              <h3 class="price-item__name">鍼灸 + 整体セット</h3>
-              <p class="price-item__desc">鍼灸の深部アプローチと整体の骨格調整を組み合わせた総合コース。</p>
-              <span class="price-item__time">90分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥9,900</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">美容鍼</h3>
-              <p class="price-item__desc">顔への鍼施術により、肌のターンオーバーを促進。リフトアップ・むくみ改善に。</p>
-              <span class="price-item__time">50分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥8,800</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-        </div>
-        <p class="menu__note">※ 鍼が初めての方はカウンセリングにて施術前に詳しくご説明いたします</p>
-      </div>
-
-      <!-- 産後ケア -->
-      <div id="panel-sango" class="menu__panel" role="tabpanel">
-        <div class="price-list">
-          <div class="price-item price-item--featured reveal">
-            <div class="price-item__badge">産後ママに人気</div>
-            <div class="price-item__info">
-              <h3 class="price-item__name">産後骨盤矯正</h3>
-              <p class="price-item__desc">出産で開いた骨盤を正しい位置に戻す専門コース。産後2ヶ月〜受付可能。</p>
-              <span class="price-item__time">60分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥7,700</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">産後ケアプラン（3回）</h3>
-              <p class="price-item__desc">骨盤の定着を促す3回セットプラン。単回より ¥3,300 お得。</p>
-              <span class="price-item__time">60分 × 3回</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥19,800</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-          <div class="price-item reveal">
-            <div class="price-item__info">
-              <h3 class="price-item__name">産後全身ケア</h3>
-              <p class="price-item__desc">骨盤矯正に加え、授乳による肩こり・腰痛もトータルケア。</p>
-              <span class="price-item__time">90分</span>
-            </div>
-            <div class="price-item__price">
-              <span class="price-item__amount">¥11,000</span>
-              <span class="price-item__tax">税込</span>
-            </div>
-          </div>
-        </div>
-        <p class="menu__note">※ お子様連れでもお気軽にどうぞ（キッズスペースあり）</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Booking Flow ───────────────────────────────────────────── -->
-  <section class="flow" id="flow">
-    <div class="container">
-      <div class="section-header section-header--light reveal">
-        <span class="label label--light">How to Book</span>
-        <h2 class="section-title section-title--light">予約の流れ</h2>
-        <p class="section-desc">LINEで簡単4ステップ。最短当日にご来院いただけます。</p>
-      </div>
-      <div class="flow__steps">
-        <div class="flow__step reveal">
-          <div class="flow__step-num">01</div>
-          <div class="flow__step-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M24 4C12.954 4 4 12.954 4 24s8.954 20 20 20 20-8.954 20-20S35.046 4 24 4z"/>
-              <path d="M16 24s2 4 8 4 8-4 8-4"/>
-              <circle cx="18" cy="20" r="1.5" fill="currentColor" stroke="none"/>
-              <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
-            </svg>
-          </div>
-          <h3 class="flow__step-title">LINEを<br>友だち追加</h3>
-          <p class="flow__step-desc">QRコードまたはボタンから公式LINEを友だち追加してください</p>
-        </div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__step reveal">
-          <div class="flow__step-num">02</div>
-          <div class="flow__step-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="8" y="12" width="32" height="28" rx="2"/>
-              <path d="M16 8v8M32 8v8M8 24h32M16 32h8"/>
-            </svg>
-          </div>
-          <h3 class="flow__step-title">日時・メニューを<br>選択</h3>
-          <p class="flow__step-desc">ご希望の日時とコースをLINEメッセージにてお知らせください</p>
-        </div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__step reveal">
-          <div class="flow__step-num">03</div>
-          <div class="flow__step-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M12 40V20l12-12 12 12v20"/>
-              <rect x="20" y="28" width="8" height="12"/>
-              <path d="M12 20H8M40 20h-4"/>
-            </svg>
-          </div>
-          <h3 class="flow__step-title">ご来院</h3>
-          <p class="flow__step-desc">予約日時にご来院ください。初回はカウンセリングシートにご記入いただきます</p>
-        </div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__step reveal">
-          <div class="flow__step-num">04</div>
-          <div class="flow__step-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M28 8c6 2 10 8 10 16 0 9.941-8.059 18-18 18S2 33.941 2 24c0-8 4-14 10-16"/>
-              <path d="M24 4v20"/>
-              <path d="M16 18l8 6 8-6"/>
-            </svg>
-          </div>
-          <h3 class="flow__step-title">施術・<br>アフターケア</h3>
-          <p class="flow__step-desc">施術後にお体の状態をご説明。ホームケアのアドバイスもお伝えします</p>
-        </div>
-      </div>
-      <div class="flow__cta reveal">
-        <a href="https://line.me/R/" class="btn btn--line btn--line-large" target="_blank" rel="noopener">
-          <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        <a href="https://line.me/R/" class="btn-line btn-line--lg" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
           LINEで予約する（無料）
         </a>
-        <p class="flow__cta-note">24時間受付 ・ 返信は営業時間内（10:00 〜 21:00）</p>
+        <a href="#price" class="btn-ghost">料金を見る →</a>
+      </div>
+    </div>
+    <div class="hero__visual fade-up fade-up--delay">
+      <div class="hero__img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=85&auto=format&fit=crop"
+          alt="施術の様子"
+          width="800"
+          height="960"
+          loading="eager"
+        />
+        <div class="hero__float-card">
+          <span class="hero__float-icon" aria-hidden="true">🎁</span>
+          <div>
+            <p class="hero__float-title">初回カウンセリング</p>
+            <p class="hero__float-price"><strong>無料</strong></p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Reviews ───────────────────────────────────────────────── -->
+  <!-- ── Symptoms ────────────────────────────────────────────── -->
+  <section class="symptoms" id="symptoms">
+    <div class="container">
+      <div class="section-head fade-up">
+        <p class="section-eyebrow">Symptoms</p>
+        <h2 class="section-title">こんなお悩み<br class="sp-only">ありませんか？</h2>
+      </div>
+      <div class="symptoms__grid fade-up">
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">😣</span>
+          <span>腰痛・ぎっくり腰</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">😮‍💨</span>
+          <span>肩こり・首こり</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">🤕</span>
+          <span>慢性的な頭痛</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">🤰</span>
+          <span>産後の骨盤の歪み</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">🏃</span>
+          <span>スポーツ後の疲労</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">😴</span>
+          <span>慢性的な倦怠感</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">⚡</span>
+          <span>坐骨神経痛</span>
+        </div>
+        <div class="symptom-chip">
+          <span class="symptom-chip__icon" aria-hidden="true">🧍</span>
+          <span>猫背・姿勢の歪み</span>
+        </div>
+      </div>
+      <p class="symptoms__note fade-up">
+        当院では初回に丁寧なカウンセリングを行い、お体の状態と痛みの原因を正確に把握してから施術を行います。
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Features ────────────────────────────────────────────── -->
+  <section class="features">
+    <div class="container">
+      <div class="features__grid">
+        <div class="feature-card fade-up">
+          <div class="feature-card__num" aria-hidden="true">01</div>
+          <div class="feature-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="4" width="28" height="32" rx="3"/>
+              <path d="M13 4v5a7 7 0 0 0 14 0V4"/>
+              <path d="M13 20h14M13 27h8"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">完全個室制</h3>
+          <p class="feature-card__desc">すべての施術室は完全個室。周囲を気にせず、リラックスして施術を受けていただける環境を整えています。</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card__num" aria-hidden="true">02</div>
+          <div class="feature-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="20" cy="13" r="7"/>
+              <path d="M6 36c0-7.732 6.268-14 14-14s14 6.268 14 14"/>
+              <path d="M25 22.5l2 5-2 5M15 22.5l-2 5 2 5"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">国家資格保有者</h3>
+          <p class="feature-card__desc">柔道整復師・鍼灸師の国家資格を持つ施術者のみが担当。確かな知識と技術で、お体の根本的な改善を目指します。</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card__num" aria-hidden="true">03</div>
+          <div class="feature-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="20" cy="20" r="15"/>
+              <path d="M20 10v10l6 4"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">当日予約OK</h3>
+          <p class="feature-card__desc">LINEで24時間いつでも予約リクエストが可能。空き枠があれば当日でもご対応します。お急ぎの方もご相談ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Price ────────────────────────────────────────────────── -->
+  <section class="price" id="price">
+    <div class="container">
+      <div class="section-head fade-up">
+        <p class="section-eyebrow">Price Menu</p>
+        <h2 class="section-title">料金表</h2>
+        <p class="section-desc">すべて税込み表示。初回は無料カウンセリング付きです。</p>
+      </div>
+
+      <div class="price__cols">
+        <!-- 整体 -->
+        <div class="price-col fade-up">
+          <div class="price-col__head">
+            <span class="price-col__num" aria-hidden="true">01</span>
+            <h3 class="price-col__title">整体コース</h3>
+          </div>
+          <ul class="price-col__list">
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">首・肩集中</span>
+                <span class="price-row__time">30分</span>
+              </div>
+              <span class="price-row__price">¥3,300</span>
+            </li>
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">全身整体</span>
+                <span class="price-row__time">60分</span>
+              </div>
+              <span class="price-row__price">¥6,600</span>
+            </li>
+            <li class="price-row price-row--hot">
+              <div class="price-row__badge">人気No.1</div>
+              <div class="price-row__info">
+                <span class="price-row__name">全身プレミアム</span>
+                <span class="price-row__time">90分</span>
+              </div>
+              <span class="price-row__price">¥9,900</span>
+            </li>
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">腰痛特化</span>
+                <span class="price-row__time">60分</span>
+              </div>
+              <span class="price-row__price">¥7,700</span>
+            </li>
+          </ul>
+          <div class="price-col__note">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            初回限定：全身整体60分 <strong>¥4,980</strong>
+          </div>
+        </div>
+
+        <!-- 鍼灸 -->
+        <div class="price-col fade-up">
+          <div class="price-col__head">
+            <span class="price-col__num" aria-hidden="true">02</span>
+            <h3 class="price-col__title">鍼灸コース</h3>
+          </div>
+          <ul class="price-col__list">
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">鍼灸治療</span>
+                <span class="price-row__time">40分</span>
+              </div>
+              <span class="price-row__price">¥5,500</span>
+            </li>
+            <li class="price-row price-row--hot">
+              <div class="price-row__badge">おすすめ</div>
+              <div class="price-row__info">
+                <span class="price-row__name">鍼灸＋整体セット</span>
+                <span class="price-row__time">90分</span>
+              </div>
+              <span class="price-row__price">¥9,900</span>
+            </li>
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">美容鍼</span>
+                <span class="price-row__time">50分</span>
+              </div>
+              <span class="price-row__price">¥8,800</span>
+            </li>
+          </ul>
+          <div class="price-col__note">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            鍼初心者の方には施術前に詳しくご説明します
+          </div>
+        </div>
+
+        <!-- 産後ケア -->
+        <div class="price-col fade-up">
+          <div class="price-col__head">
+            <span class="price-col__num" aria-hidden="true">03</span>
+            <h3 class="price-col__title">産後ケア</h3>
+          </div>
+          <ul class="price-col__list">
+            <li class="price-row price-row--hot">
+              <div class="price-row__badge">産後ママに人気</div>
+              <div class="price-row__info">
+                <span class="price-row__name">産後骨盤矯正</span>
+                <span class="price-row__time">60分</span>
+              </div>
+              <span class="price-row__price">¥7,700</span>
+            </li>
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">3回セットプラン</span>
+                <span class="price-row__time">60分×3</span>
+              </div>
+              <span class="price-row__price">¥19,800</span>
+            </li>
+            <li class="price-row">
+              <div class="price-row__info">
+                <span class="price-row__name">産後全身ケア</span>
+                <span class="price-row__time">90分</span>
+              </div>
+              <span class="price-row__price">¥11,000</span>
+            </li>
+          </ul>
+          <div class="price-col__note">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            お子様連れOK（キッズスペースあり）
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Flow ─────────────────────────────────────────────────── -->
+  <section class="flow" id="flow">
+    <div class="container">
+      <div class="section-head section-head--light fade-up">
+        <p class="section-eyebrow">How to Book</p>
+        <h2 class="section-title">予約の流れ</h2>
+        <p class="section-desc">LINEで4ステップ。最短当日来院が可能です。</p>
+      </div>
+      <div class="flow__timeline">
+        <div class="flow-step fade-up">
+          <div class="flow-step__marker">
+            <div class="flow-step__circle">01</div>
+            <div class="flow-step__line" aria-hidden="true"></div>
+          </div>
+          <div class="flow-step__body">
+            <h3 class="flow-step__title">LINEを友だち追加</h3>
+            <p class="flow-step__desc">右下のボタンまたはQRコードから公式LINEを友だち追加してください。お気軽にご連絡ください。</p>
+          </div>
+        </div>
+        <div class="flow-step fade-up">
+          <div class="flow-step__marker">
+            <div class="flow-step__circle">02</div>
+            <div class="flow-step__line" aria-hidden="true"></div>
+          </div>
+          <div class="flow-step__body">
+            <h3 class="flow-step__title">日時とメニューを伝える</h3>
+            <p class="flow-step__desc">ご希望の日時・コース・お悩みをLINEでメッセージ。スタッフが空き状況をご確認してすぐに返信します。</p>
+          </div>
+        </div>
+        <div class="flow-step fade-up">
+          <div class="flow-step__marker">
+            <div class="flow-step__circle">03</div>
+            <div class="flow-step__line" aria-hidden="true"></div>
+          </div>
+          <div class="flow-step__body">
+            <h3 class="flow-step__title">ご来院・カウンセリング</h3>
+            <p class="flow-step__desc">お体の状態やお悩みをカウンセリングシートと問診でお聞きします。初回は特に丁寧に原因を探ります。</p>
+          </div>
+        </div>
+        <div class="flow-step fade-up">
+          <div class="flow-step__marker">
+            <div class="flow-step__circle">04</div>
+          </div>
+          <div class="flow-step__body">
+            <h3 class="flow-step__title">施術・アフターアドバイス</h3>
+            <p class="flow-step__desc">施術後に体の変化をご説明し、ホームケアのアドバイスをお伝えします。継続ケアのご提案も行います。</p>
+          </div>
+        </div>
+      </div>
+      <div class="flow__cta fade-up">
+        <a href="https://line.me/R/" class="btn-line btn-line--lg" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+          LINEで今すぐ予約（24時間受付）
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Reviews ──────────────────────────────────────────────── -->
   <section class="reviews" id="reviews">
     <div class="container">
-      <div class="section-header reveal">
-        <span class="label">Reviews</span>
-        <h2 class="section-title">口コミ</h2>
-        <p class="section-desc">実際にご来院いただいたお客様の声です</p>
+      <div class="section-head fade-up">
+        <p class="section-eyebrow">Reviews</p>
+        <h2 class="section-title">お客様の声</h2>
       </div>
       <div class="reviews__grid">
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中5点">★★★★★</div>
-          <p class="review-card__text">「長年悩んでいた腰痛が3回の施術で劇的に改善しました。先生が丁寧にカウンセリングしてくださり、原因を詳しく説明してもらえたのが安心でした。」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">K.T さん</span>
-            <span class="review-card__meta">40代・男性 / 腰痛</span>
+        <div class="review fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">長年悩んでいた腰痛が3回の施術で劇的に改善しました。先生が丁寧にカウンセリングしてくださり、原因を詳しく説明してもらえたのが安心でした。</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中5点">★★★★★</span>
+            <span class="review__author">K.T さん — 40代・男性／腰痛</span>
           </div>
         </div>
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中5点">★★★★★</div>
-          <p class="review-card__text">「産後の骨盤矯正でお世話になりました。赤ちゃん連れでも快く受け入れていただき、施術後は体が楽になるのを実感。4回目の今も通っています！」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">M.S さん</span>
-            <span class="review-card__meta">30代・女性 / 産後ケア</span>
+        <div class="review review--offset fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">産後の骨盤矯正でお世話になりました。赤ちゃん連れでも快く受け入れていただき、施術後は体が楽になるのを実感。4回目の今も通っています！</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中5点">★★★★★</span>
+            <span class="review__author">M.S さん — 30代・女性／産後ケア</span>
           </div>
         </div>
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中5点">★★★★★</div>
-          <p class="review-card__text">「デスクワークで慢性的な肩こりに悩んでいましたが、整体と鍼灸のセットコースで別人のように楽になりました。LINEで予約できるのも便利です。」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">Y.O さん</span>
-            <span class="review-card__meta">30代・女性 / 肩こり</span>
+        <div class="review fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">デスクワークで慢性的な肩こりに悩んでいましたが、整体と鍼灸のセットコースで別人のように楽になりました。LINEで予約できるのも便利です。</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中5点">★★★★★</span>
+            <span class="review__author">Y.O さん — 30代・女性／肩こり</span>
           </div>
         </div>
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中5点">★★★★★</div>
-          <p class="review-card__text">「完全個室なので人目が気にならず、リラックスして施術を受けられました。スタッフの方が国家資格を持っているというのも信頼感があります。」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">H.N さん</span>
-            <span class="review-card__meta">50代・男性 / 全身疲労</span>
+        <div class="review review--offset fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">完全個室なので人目が気にならず、リラックスして施術を受けられました。国家資格を持っているというのも信頼感があります。月1回のメンテナンスで通っています。</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中5点">★★★★★</span>
+            <span class="review__author">H.N さん — 50代・男性／全身疲労</span>
           </div>
         </div>
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中5点">★★★★★</div>
-          <p class="review-card__text">「頭痛と首の痛みで悩んでいたところ、知人に紹介してもらいました。2回目の施術後から頭痛の頻度がぐんと減り、今では月1回のメンテナンスで来ています。」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">R.F さん</span>
-            <span class="review-card__meta">20代・女性 / 頭痛・首痛</span>
+        <div class="review fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">頭痛と首の痛みで悩んでいたところ紹介してもらいました。2回目の施術後から頭痛の頻度がぐんと減り、今では月1回のメンテナンスで来ています。</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中5点">★★★★★</span>
+            <span class="review__author">R.F さん — 20代・女性／頭痛・首痛</span>
           </div>
         </div>
-        <div class="review-card reveal">
-          <div class="review-card__stars" aria-label="5点中4点">★★★★☆</div>
-          <p class="review-card__text">「当日予約OKというのが助かります。急に腰が痛くなったときも対応していただけました。施術の説明が丁寧で、素人にもわかりやすかったです。」</p>
-          <div class="review-card__footer">
-            <span class="review-card__name">T.W さん</span>
-            <span class="review-card__meta">40代・男性 / 急性腰痛</span>
+        <div class="review review--offset fade-up">
+          <div class="review__quote" aria-hidden="true">"</div>
+          <p class="review__text">当日予約OKというのが助かります。急に腰が痛くなったときも対応していただけました。施術の説明が丁寧で、素人にもわかりやすかったです。</p>
+          <div class="review__meta">
+            <span class="review__stars" aria-label="5点中4点">★★★★☆</span>
+            <span class="review__author">T.W さん — 40代・男性／急性腰痛</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Access ────────────────────────────────────────────────── -->
+  <!-- ── FAQ ──────────────────────────────────────────────────── -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-head fade-up">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 class="section-title">よくあるご質問</h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item fade-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>初めてでも大丈夫ですか？</span>
+            <span class="faq-item__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-item__a">
+            <p>はい、初めての方も安心してお越しください。来院後にカウンセリングシートへのご記入と問診を行い、お体の状態をしっかり確認してから施術に入ります。無理な施術は一切行いません。</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>予約なしで行けますか？</span>
+            <span class="faq-item__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-item__a">
+            <p>完全予約制となっております。LINEまたはお電話にてご予約をお願いいたします。当日予約も空き状況によってご対応可能です。まずはLINEでご連絡ください。</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>子ども連れでも来院できますか？</span>
+            <span class="faq-item__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-item__a">
+            <p>はい、キッズスペースをご用意しています。特に産後ケアコースをご利用のお母さんはお子様連れで来院される方が多くいらっしゃいます。ご不安な点はお気軽にご相談ください。</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>施術後に副作用はありますか？</span>
+            <span class="faq-item__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-item__a">
+            <p>施術後に「好転反応」として、一時的なだるさや筋肉痛のような症状が出ることがあります。これは体が正常な状態に戻ろうとしているサインです。通常1〜2日で改善します。気になる症状があればお気軽にご連絡ください。</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>何回通えば効果が出ますか？</span>
+            <span class="faq-item__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-item__a">
+            <p>症状の程度や期間によって異なりますが、多くの方が2〜5回の施術で改善を実感されています。初回のカウンセリングで目安となる施術プランをご提案いたします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Access ────────────────────────────────────────────────── -->
   <section class="access" id="access">
     <div class="container">
-      <div class="section-header section-header--light reveal">
-        <span class="label label--light">Access</span>
-        <h2 class="section-title section-title--light">アクセス</h2>
+      <div class="section-head fade-up">
+        <p class="section-eyebrow">Access</p>
+        <h2 class="section-title">アクセス</h2>
       </div>
       <div class="access__grid">
-        <div class="access__info">
-          <div class="access__item reveal">
-            <div class="access__icon" aria-hidden="true">◆</div>
-            <div>
-              <p class="access__label">住所</p>
-              <p class="access__value">東京都渋谷区神南1-2-3<br>サンプルビル 3F<span class="access__dummy">※ サンプルのため架空の住所です</span></p>
+        <div class="access__info fade-up">
+          <dl class="access__dl">
+            <div class="access__row">
+              <dt>住所</dt>
+              <dd>
+                東京都渋谷区神南1-2-3 サンプルビル3F
+                <span class="dummy-note">※架空の住所（サンプル）</span>
+              </dd>
             </div>
-          </div>
-          <div class="access__item reveal">
-            <div class="access__icon" aria-hidden="true">◆</div>
-            <div>
-              <p class="access__label">アクセス</p>
-              <p class="access__value">渋谷駅 ハチ公口より徒歩5分<br>代々木公園駅より徒歩8分</p>
+            <div class="access__row">
+              <dt>アクセス</dt>
+              <dd>渋谷駅 ハチ公口より徒歩5分<br>代々木公園駅より徒歩8分</dd>
             </div>
-          </div>
-          <div class="access__item reveal">
-            <div class="access__icon" aria-hidden="true">◆</div>
-            <div>
-              <p class="access__label">営業時間</p>
-              <p class="access__value">
-                平日 10:00 〜 21:00<br>
-                土日祝 10:00 〜 19:00<br>
-                <span class="access__hours-note">不定休（LINEにてご確認ください）</span>
-              </p>
+            <div class="access__row">
+              <dt>営業時間</dt>
+              <dd>
+                平日　10:00〜21:00<br>
+                土日祝　10:00〜19:00<br>
+                <small>不定休（LINEにてご確認ください）</small>
+              </dd>
             </div>
-          </div>
-          <div class="access__item reveal">
-            <div class="access__icon" aria-hidden="true">◆</div>
-            <div>
-              <p class="access__label">ご予約</p>
-              <p class="access__value">LINE公式アカウントより<br>24時間受付中</p>
+            <div class="access__row">
+              <dt>ご予約</dt>
+              <dd>LINE公式アカウントにて24時間受付</dd>
             </div>
-          </div>
-          <div class="access__line-btn reveal">
-            <a href="https://line.me/R/" class="btn btn--line" target="_blank" rel="noopener">
-              <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-              LINEで予約・お問い合わせ
-            </a>
-          </div>
+          </dl>
+          <a href="https://line.me/R/" class="btn-line" target="_blank" rel="noopener" style="margin-top:28px;display:inline-flex;align-items:center;gap:8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+            LINEで予約・お問い合わせ
+          </a>
         </div>
-        <div class="access__map reveal">
+        <div class="access__map fade-up">
           <div class="access__map-inner">
-            <div class="access__map-placeholder">
-              <div class="access__map-pin"></div>
-              <p>YURAGI 整体院</p>
-              <p class="access__map-addr">渋谷区神南1-2-3</p>
-            </div>
+            <div class="access__pin" aria-hidden="true"></div>
+            <p class="access__map-name">からだ工房 Midori</p>
+            <p class="access__map-addr">渋谷区神南1-2-3</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Floating LINE FAB ─────────────────────────────────────── -->
-  <a href="https://line.me/R/" class="line-fab" target="_blank" rel="noopener" id="lineFab" aria-label="LINEで予約する">
-    <svg class="line-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-    <span>LINE予約</span>
-  </a>
+  <!-- ── CTA Banner ────────────────────────────────────────────── -->
+  <section class="cta-banner">
+    <div class="cta-banner__inner fade-up">
+      <div class="cta-banner__text">
+        <h2 class="cta-banner__title">まずは気軽に<br>ご相談ください</h2>
+        <p class="cta-banner__desc">初回カウンセリング無料 ・ 完全個室 ・ 当日予約OK</p>
+      </div>
+      <a href="https://line.me/R/" class="btn-line btn-line--lg cta-banner__btn" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINEで予約する（無料）
+      </a>
+    </div>
+  </section>
 
-  <!-- ─── Portfolio CTA ─────────────────────────────────────────── -->
+  <!-- ── Portfolio CTA ─────────────────────────────────────────── -->
   <section class="portfolio-cta">
     <div class="container">
-      <div class="portfolio-cta__inner">
+      <div class="portfolio-cta__inner fade-up">
         <div>
-          <p class="label">Portfolio</p>
-          <h2 class="portfolio-cta__title">あなたの整体院サイトを<br>制作しませんか？</h2>
-          <p class="portfolio-cta__desc">このサイトはWebデザインのサンプルです。整体院・接骨院・鍼灸院向けのサイト制作も承っております。LINE予約連携、料金表、口コミセクションなど、集客に特化したデザインでご提案します。</p>
-          <ul class="portfolio-cta__features">
-            <li>レスポンシブデザイン対応（スマホ・PC・タブレット）</li>
+          <p class="section-eyebrow">Portfolio</p>
+          <h2 class="portfolio-cta__title">整体院・接骨院の<br>サイト制作を承ります</h2>
+          <p class="portfolio-cta__desc">このサイトはWebデザインのサンプルです。LINE予約連携・料金表・口コミ・SEO対策など、集客に必要な要素を一式ご提案します。</p>
+          <ul class="portfolio-cta__list">
+            <li>レスポンシブ対応（スマホ・PC・タブレット）</li>
             <li>LINE公式アカウント予約ボタン設置</li>
-            <li>SEO対策・表示速度最適化</li>
-            <li>Googleマップ・口コミ連携</li>
+            <li>SEO対策・Googleマップ連携</li>
+            <li>ページ表示速度の最適化</li>
           </ul>
         </div>
         <div class="portfolio-cta__action">
-          <a href="#" class="btn btn--cta">お問い合わせ</a>
-          <span class="portfolio-cta__note">制作費の目安：¥80,000〜</span>
+          <a href="#" class="btn-contact">お問い合わせ</a>
+          <span class="portfolio-cta__price">制作費の目安：¥80,000〜</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Footer ────────────────────────────────────────────────── -->
+  <!-- ── Footer ────────────────────────────────────────────────── -->
   <footer class="footer">
     <div class="container">
       <div class="footer__inner">
         <div class="footer__brand">
-          <p class="footer__logo">YURAGI</p>
+          <p class="footer__logo">からだ工房 Midori</p>
           <p class="footer__tagline">根本改善の整体・鍼灸院</p>
         </div>
         <nav class="footer__nav" aria-label="フッターナビ">
-          <a href="#about">About</a>
-          <a href="#menu">料金表</a>
+          <a href="#symptoms">お悩み</a>
+          <a href="#price">料金</a>
           <a href="#flow">予約の流れ</a>
           <a href="#reviews">口コミ</a>
           <a href="#access">アクセス</a>
         </nav>
-        <p class="footer__copy">© 2025 YURAGI 整体院</p>
-        <p class="footer__sample-note">※ このサイトはポートフォリオ用サンプルです。実在の院ではありません。</p>
+        <p class="footer__copy">© 2025 からだ工房 Midori</p>
+        <p class="footer__note">※ このサイトはポートフォリオ用サンプルです。実在の院ではありません。</p>
       </div>
     </div>
   </footer>
+
+  <!-- ── Floating LINE FAB ─────────────────────────────────────── -->
+  <a href="https://line.me/R/" class="line-fab" id="lineFab" target="_blank" rel="noopener" aria-label="LINEで予約する">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.07 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    <span>LINE予約</span>
+  </a>
 
   <script src="main.js"></script>
 </body>
